@@ -1,6 +1,6 @@
-# Hi, I'm Vaurolla Azzahra (Olla) 👋
+# Hi, I'm Vaurolla 👋
 
-**Informatics student at Universitas Multimedia Nusantara** · GPA 3.73 · Tangerang, Indonesia
+**Informatics student at Universitas Multimedia Nusantara** · Tangerang, Indonesia
 
 I build full-stack web apps, Android apps, and machine learning projects.
 **Open to internships in software development and data**
