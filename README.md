@@ -3,7 +3,7 @@
 **Informatics student at Universitas Multimedia Nusantara** · Tangerang, Indonesia
 
 I build full-stack web apps, Android apps, and machine learning projects.
-**Open to internships in software development and data**
+**Open to internships in software development, mobile, and data**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=netlify&logoColor=white)](https://vaurolla.netlify.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vaurolla-azzahra-86105b325/)
@@ -14,11 +14,11 @@ I build full-stack web apps, Android apps, and machine learning projects.
 | Project | What it does | Stack |
 | --- | --- | --- |
 | [**GearHub Web**](https://github.com/vaurollaaa/GearHub) · [live demo](https://gearhub-web-theta.vercel.app) | Peer-to-peer camera and audio gear rental for students, with deposit escrow and a wallet ledger | React, FastAPI, PostgreSQL |
-| [**GearHub Android**](https://github.com/aishareissani/GearHub) *(team of 4)* | Offline-first rental app with student ID verification using OCR | Kotlin, Jetpack Compose, Supabase |
+| [**GearHub Android**](https://github.com/aishareissani/GearHub) *(team project)* | Offline-first rental app with student ID verification using OCR | Kotlin, Jetpack Compose, Supabase |
 | [**Customer Churn Prediction**](https://github.com/vaurollaaa/churn-prediction-online-retail) | Ranks customers by churn risk. The top 30% captures 50% of churners | Python, scikit-learn, SHAP |
 | [**PPE Compliance Detection**](https://github.com/vaurollaaa/ppe-compliance-detection) *(team project)* | Detects 12 classes of protective equipment with semi-supervised learning (mAP@0.5 0.837) | YOLOv9, PyTorch |
 | [**NC-GAT ECG Classification**](https://github.com/vaurollaaa/ncgat-ecg-classification) | Graph attention across 12 ECG leads, tested for noise robustness | PyTorch |
-| [**No Caller ID**](https://github.com/vaurollaaa/GameDev_NoCallerID) *(team of 4)* | First-person horror game about spotting phone scams | Unity 6, C# |
+| [**No Caller ID**](https://github.com/vaurollaaa/GameDev_NoCallerID) *(team project)* | First-person horror game about spotting phone scams | Unity 6, C# |
 
 ## 🧰 Tech stack
 
